@@ -1,0 +1,214 @@
+/* Clip decorative light spilling outside the portrait without creating a scroll container. */
+#about{overflow-x:clip;overflow-clip-margin:0}
+#projects{height:365svh}
+#process{height:350svh}
+#home:not(.on-screen) .ink,#skills:not(.on-screen) *,#skills:not(.on-screen) *:before,#skills:not(.on-screen) *:after{animation-play-state:paused!important}
+#projects:not(.on-screen) .orbit-card,#skills:not(.on-screen) .leaf{will-change:auto}
+#projects.on-screen .orbit-card{will-change:transform,opacity}
+#contact #copy-email{position:relative;display:inline-flex;vertical-align:middle;padding:10px;margin:0 0 0 6px;color:#ff8858;cursor:pointer}
+#copy-email span:not(:empty){position:absolute;bottom:100%;right:0;font:13px Space;background:#fff2db;color:#1b120d;white-space:nowrap;padding:6px 11px;border-radius:10px}
+#copy-email:hover{color:#fff!important}
+:focus-visible{outline:2px solid #ff8c55;outline-offset:4px}
+#projects .orbit-card[tabindex="0"]{cursor:pointer}
+#projects .orbit-card[tabindex="0"]:after{content:'Open project';position:absolute;bottom:6%;left:50%;background:#100f0df5;color:#fff3de;font:600 14px Space;padding:10px 18px;white-space:nowrap;border-radius:32px;transform:translate(-50%,8px);opacity:0;transition:opacity .2s,transform .2s;pointer-events:none}
+#projects .orbit-card[tabindex="0"]:is(:hover,:focus-visible):after{opacity:1;transform:translate(-50%,0)}
+#case .engineering{padding:18px 0 0}
+#case .engineering strong{display:block;text-transform:uppercase;letter-spacing:.12em;color:var(--tone);font:13px monospace;margin-bottom:10px}
+#case .engineering p{font-size:16px;max-width:62ch}
+#case .engineering a{display:inline-block;margin-top:15px;padding-bottom:3px;border-bottom:1px solid var(--tone)}
+@media(min-width:761px) and (max-width:1150px){
+ header{grid-template-columns:1fr auto 1fr;gap:15px}
+ header .availability{font-size:12px;max-width:200px}
+ header nav{gap:25px;font-size:12px}
+ header .pill{font-size:12px;padding:12px 17px}
+ .current-link{inset:-8px -9px -8px -13px}
+ .current-link:before{left:4px}
+}
+@media(max-width:800px){
+ #contact .talk-address{font-size:clamp(15px,4.65vw,23px)}
+ #contact #copy-email{margin:0;padding:9px}
+ #about .photo:before{inset-inline:-10%}
+ #about .notepad{width:94%;margin-left:1%}
+ header.glass-nav{background:#0b0a09f5;backdrop-filter:none;-webkit-backdrop-filter:none}
+ #projects .partners{filter:none}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ #process{height:auto}
+ #projects .orbit-card{transition:none}
+}
+main #skills.on-screen .drum.gliding .leaf{will-change:transform,opacity}main #skills .drum.gliding .leaf svg{filter:none} @media (prefers-reduced-motion:reduce){main #skills .drum:not(.dragging) .leaf{transition:none}}
+
+/* Keep the project and its evidence together. */
+#projects .inspect-project{grid-area:3/1;align-self:start;justify-self:start;margin:1svh 0 0 63%;position:relative;z-index:2;cursor:pointer;padding:6px 0;color:var(--tone);font:700 clamp(14px,1.15vw,20px) Space;text-decoration:underline;text-underline-offset:5px}
+#projects .stack{align-self:end;grid-area:3/2;font-size:clamp(12px,1vw,18px);line-height:1.35}
+#projects .orbit-card[tabindex="0"]:after{display:none}
+#case .switch :is(button,a){min-height:44px;display:inline-flex;align-items:center}
+#case .example{background:#ffffff08;border-block:1px solid #ffffff22;padding:22px 5%;display:grid;gap:18px}
+#case .example label{display:grid;gap:9px;font:16px Space}
+#case select{color:#fff;background:#211d19;border:1px solid #fff5;min-height:46px;padding:8px;border-radius:8px;max-width:100%;font:16px Space}
+#case output{font:700 18px/1.4 Space;color:var(--tone)}
+#about .sheet p:not(.motto),#about .education{font:400 clamp(16px,min(1.27vw,2.25svh),26px)/1.48 Space;letter-spacing:-.01em}
+#about .sheet mark{font-weight:700}
+#about .sheet a{padding:6px 0}
+#process .build-pin{background:radial-gradient(ellipse 48% 76% at 71% 52%,#50251f,transparent),#140f11}
+#process{--honey:#ffb25d}
+@media(max-aspect-ratio:6/5){
+ #projects .pin{grid-template:13% 41% 46% / 60% 40%;background:radial-gradient(ellipse 80% 49% at 50% 32%,var(--wash),transparent),#100e0d}
+ #projects .scene{grid-area:2/1/3/3;width:100%;mask-image:none}
+ #projects .orbit-card{width:min(88cqw,134cqh);border-radius:10px}
+ #projects .partners{grid-area:3/2;align-self:center;height:91%;width:108%;transform:translateX(6%)}
+ #projects #copy{grid-area:3/1;align-self:center;gap:1.1svh;padding-bottom:43px;max-width:none}
+ #projects #copy h3{font-size:min(6.7vw,4svh)}
+ #projects #copy p{font:400 clamp(14px,1.79svh,20px)/1.36 Space}
+ #projects .stack{align-self:start;font-size:clamp(11px,1.48svh,16px)}
+ #projects .inspect-project{margin:0;align-self:end;min-height:44px;margin-bottom:2svh;font-size:16px}
+}
+@media(max-width:760px){
+ header .long-status{display:none}
+ #contact footer a{padding:12px 3px;min-height:42px}
+ #contact footer{row-gap:2px}
+ #about .sheet p:not(.motto),#about .education{font-size:16px}
+ #about .education time{white-space:nowrap}
+ #process .build-art{width:min(106%,calc((64svh - 148px)*1.08))}
+ #process .room-name{font-size:clamp(12px,3.2vw,15px)}
+ #process .build-pin{background:radial-gradient(ellipse 75% 45% at 50% 69%,#55291c,transparent),#140f11}
+}
+@media(max-width:600px) and (orientation:portrait){
+ main #skills .leaf{width:46%;left:27%;right:auto;padding:3cqw;font-size:2.9cqw}
+ main #skills .leaf strong{font-size:4.6cqw}
+ main #skills .drum{height:52cqw}
+ .chosen .tags{gap:7px}
+ .chosen .tags span{font-size:13px;gap:4px}
+ .chosen .tags svg{width:16px;height:16px}
+ .chosen{padding-top:12px;gap:12px}
+ #case h2{font-size:34px}
+ #case .switch{gap:4px 14px;margin-top:10px}
+}
+@media(max-height:730px) and (orientation:portrait){
+ #projects .pin{grid-template:12% 39% 49% / 64% 36%}
+ #projects #copy small{display:none}
+ #projects #copy p{font-size:13px}
+ #projects .inspect-project{margin-bottom:0}
+ .chosen{gap:6px;padding-top:6px}
+}
+@media(max-height:610px) and (orientation:landscape){
+ #projects .inspect-project{grid-area:1/1;margin:0;align-self:center}
+ #projects .stack{grid-area:1/2}
+}
+header .long-status{font-weight:inherit}
+header .availability .long-status{color:inherit}
+#skills .skill-stage{overflow-x:clip}
+@media(max-aspect-ratio:6/5){
+ #projects .pin{grid-template-rows:13% 39% 48%}
+ #projects #copy{padding:0;gap:clamp(4px,.95svh,12px)}
+ #projects #copy .inspect-project{min-height:42px;margin:0}
+ #projects .scene{overflow:visible}
+}
+@media(max-width:600px) and (orientation:portrait){
+ #skills .skill-stage{padding-block:0;gap:6px}
+ main #skills .leaf{width:44%;left:28%}
+ main #skills .drum{height:50cqw}
+}
+@media(max-height:680px) and (orientation:portrait){
+ #projects #copy{gap:4px}
+ #projects #copy p{line-height:1.25}
+ #projects #copy .inspect-project{min-height:36px}
+}
+@media(max-aspect-ratio:6/5){#projects #copy .inspect-project{align-self:flex-start}}
+/* Keep the scroll targets stationary while their content travels. */
+main{overflow:clip}
+main #process{background:#100e0d}
+#about.camera-pan,#contact.camera-pan{overflow:visible}
+#contact.camera-pan{background:transparent}
+.camera-vignette{position:fixed;inset:0;pointer-events:none;z-index:10;opacity:0;background:radial-gradient(ellipse at 50% 49%,transparent 24%,#fb742326 78%,#230d0780)}
+@media(prefers-reduced-motion:reduce){.camera-vignette{display:none}}
+
+/* Align the header with the 72px sticky scene offset, including tablets. */
+header.glass-nav{height:72px;background:rgba(9,9,11,.94)}
+@media(min-width:761px){
+ header .availability{grid-column:1;min-width:0}
+ header nav{grid-column:2}
+ header .pill{grid-column:3}
+ header.glass-nav .pill{padding-block:12px}
+}
+@media(min-width:761px) and (max-width:1000px){
+ header .long-status{display:none}
+ header nav{gap:22px}
+ header .availability{max-width:155px}
+}
+@media(max-width:760px){
+ header,header.glass-nav{padding-block:10px;background-color:#100e0d}
+ header:not(.glass-nav){background:transparent}
+ header button{min-width:38px;min-height:44px;margin-left:3px}
+ nav.open{max-height:calc(100dvh - 76px);overflow:auto}
+}
+@media(max-width:900px) and (orientation:portrait){
+ #home{--cover:min(92vw,46svh);padding-top:calc(73px + var(--cover))}
+ #home .stage{width:min(149vw,74svh);top:calc(74px + 6vw)}
+ #home:after{background:linear-gradient(transparent calc(72px + var(--cover)*.64),#100e0d calc(76px + var(--cover)*1.08))}
+ #home .bird-block{margin:1.8svh auto;width:clamp(156px,28svh,245px)}
+ #home .bird-block .rise-mask{width:min(68%,18svh)}
+ #home .base{height:clamp(44px,7svh,68px)}
+ #home .role h2{font-size:min(8.5vw,5.4svh)}
+}
+@media(max-height:690px) and (orientation:portrait){
+ #home{--cover:41svh}
+ #home .stage{width:66svh}
+ #home .bird-block{margin:1svh auto}
+ #home .work-label{padding-block:11px}
+}
+@media(min-width:901px){
+ #skills .skill-art{translate:-2% 0}
+ #skills .duet{width:min(111%,79svh)}
+}
+#skills .skill-stage{overflow:visible}
+#projects .scene{isolation:isolate}
+#projects .partners{z-index:1}
+#projects #copy{z-index:2}
+#projects .inspect-project{min-height:40px}
+#process .room .room-name{white-space:nowrap}
+@media(max-width:600px){
+ #process .room .room-name{font-size:clamp(10px,3vw,13px)}
+}
+@media(orientation:landscape) and (max-height:610px){
+ #home{height:100svh;min-height:375px;padding:0}
+ #home h1{top:20%;height:18%;width:100%;left:0}
+ #home .stage{width:min(87vw,146svh);top:17%}
+ #home:after{background:linear-gradient(transparent 64%,#100e0d)}
+ #home .role{position:absolute;bottom:18%;left:5%;width:31%;top:auto}
+ #home .role h2{font-size:min(5vw,9svh);margin-top:6px}
+ #home .role br{display:block}
+ #home .role small{font-size:10px}
+ #home .bird-block{position:absolute;bottom:14%;right:5%;width:clamp(140px,22vw,190px);margin:0}
+ #home .rise-mask{width:min(68%,29svh)}
+ #home .work-label{font-size:12px;padding-block:10px}
+ #home .base{position:absolute;bottom:0;left:5%;width:90%;height:12%}
+ #process .build-pin{padding:74px 5% 10px}
+ #process .build-art{width:min(95%,73svh)}
+ #process .studio-text{min-height:0}
+ #projects .inspect-project{justify-self:start;margin:0}
+ .scene-tag{display:none}
+}
+/* Keep the center room name in front of the two lower rooms. */
+#process .build-art:not(.focused) .room[aria-label="Explore Development"]{z-index:2}
+#process .build-art:not(.focused) .room[aria-label="Explore Development"] .room-name{top:93%;background:#271512e8;padding:2px 5px;border-radius:5px}
+@media(max-width:600px){
+ #process .build-art .room{width:31%}
+ #process .build-art:not(.focused) .room[aria-label="Explore Development"] .room-name{top:92%}
+ #process .build-art.focused .room{width:34%}
+}
+@media(min-width:761px) and (max-height:510px){
+ #process .build-art{width:min(95%,69svh)}
+}
+@media(max-width:760px) and (orientation:landscape){
+ #process .build-art{width:min(95%,68svh)}
+ #process .build-pin{grid-template-columns:48% 52%;padding:74px 3% 8px 4%}
+ #process .studio-text small{white-space:normal;font-size:10px}
+ #process .studio-text p{font-size:13px}
+ #process .build-track{margin-top:6px}
+}
+@media(max-aspect-ratio:6/5){
+ #projects .inspect-project{grid-area:auto}
+}
+@media(prefers-reduced-motion:reduce){#home .ink{clip-path:none}}

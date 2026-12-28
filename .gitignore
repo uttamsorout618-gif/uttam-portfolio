@@ -1,0 +1,7 @@
+node_modules/
+.openai/
+originals/
+.env
+.env.*
+*.pem
+*.key

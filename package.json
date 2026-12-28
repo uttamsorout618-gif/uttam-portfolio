@@ -1,0 +1,1 @@
+{"name":"portfolio-bridge","private":true,"scripts":{"bundle":"esbuild bridge.jsx --bundle --minify --outfile=dist/bridge.js"},"dependencies":{"framer-motion":"12.23.24","motion-dom":"12.23.23","react":"19.2.4","react-dom":"19.2.4"},"devDependencies":{"esbuild":"0.25.12"}}
